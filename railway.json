@@ -1,0 +1,14 @@
+{
+  "$schema": "https://railway.app/railway.schema.json",
+  "build": {
+    "builder": "RAILPACK",
+    "buildCommand": "if [ -n \"$DATABASE_URL\" ]; then pnpm railway:api:build; else chmod +x apps/angular-nestjs-railway-template/build-railway.sh && ./apps/angular-nestjs-railway-template/build-railway.sh; fi"
+  },
+  "deploy": {
+    "preDeployCommand": "chmod +x apps/api/pre-deploy.sh && ./apps/api/pre-deploy.sh",
+    "startCommand": "if [ -n \"$DATABASE_URL\" ]; then chmod +x apps/api/deploy.sh && ./apps/api/deploy.sh; else npx serve -s dist/apps/angular-nestjs-railway-template/browser -l $PORT; fi",
+    "restartPolicyType": "ON_FAILURE",
+    "restartPolicyMaxRetries": 10
+  }
+}
+

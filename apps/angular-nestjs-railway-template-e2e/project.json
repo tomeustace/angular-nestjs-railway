@@ -1,0 +1,9 @@
+{
+  "name": "angular-nestjs-railway-template-e2e",
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "application",
+  "sourceRoot": "apps/angular-nestjs-railway-template-e2e/src",
+  "implicitDependencies": ["angular-nestjs-railway-template"],
+  "// targets": "to see all targets run: nx show project angular-nestjs-railway-template-e2e --web",
+  "targets": {}
+}
