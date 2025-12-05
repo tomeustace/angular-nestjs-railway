@@ -85,3 +85,4 @@ echo "ℹ️  Note: Database migrations should be handled by Railway's preDeploy
 cd "$PROJECT_ROOT"
 node dist/apps/api/main.js
 
+

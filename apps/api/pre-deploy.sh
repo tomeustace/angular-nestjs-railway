@@ -33,3 +33,4 @@ else
   echo '⏭️  Skipping migrations (DATABASE_URL not set - likely client service)'
 fi
 
+

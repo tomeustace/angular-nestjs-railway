@@ -21,3 +21,4 @@ model Example {
   @@map("examples")
 }
 
+
